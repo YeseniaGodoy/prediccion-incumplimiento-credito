@@ -1,7 +1,7 @@
 import requests
 import streamlit as st
 
-API_URL = "http://127.0.0.1:8000"
+API_URL = "https://prediccion-incumplimiento-credito.onrender.com"
 
 st.set_page_config(
     page_title="Evaluador de Riesgo Crediticio",
