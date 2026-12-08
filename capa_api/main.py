@@ -22,6 +22,17 @@ app = FastAPI(
 )
 
 
+@app.get("/", tags=["Inicio"])
+def inicio():
+    """Mensaje de bienvenida que confirma que la API está operativa."""
+    return {
+        "estado": "API funcionando correctamente",
+        "servicio": "API de Riesgo Crediticio",
+        "documentacion": "http://127.0.0.1:8000/docs",
+        "salud": "http://127.0.0.1:8000/health"
+    }
+
+
 @app.get("/health", tags=["Monitoreo"])
 def health_check():
     """Verifica que el servicio y el modelo en memoria estén operativos."""

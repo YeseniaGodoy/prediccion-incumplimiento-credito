@@ -104,7 +104,7 @@ if enviado:
             st.subheader("📊 Resultado del Análisis de Riesgo")
 
             m1, m2, m3 = st.columns(3)
-            m1.metric("Decisión del Modelo", "INCUMPLE" if resultado["clase_predicha"] == 1 else "CUMPLE")
+            m1.metric("Decisión del Modelo", "NO CUMPLE" if resultado["clase_predicha"] == 1 else "CUMPLE")
             m2.metric("Probabilidad de Incumplimiento", f"{resultado['probabilidad_incumplimiento_pct']:.2f}%")
             m3.metric("Nivel de Riesgo", resultado["nivel_riesgo"])
 
